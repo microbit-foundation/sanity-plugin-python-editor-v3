@@ -45,7 +45,7 @@
     "react-icons": "^5.0.0"
   },
   "devDependencies": {
-    "@microbit/eslint-config": "^0.2.1",
+    "@microbit/eslint-config": "^0.3.0",
     "@sanity/icons": "^5.0.0",
     "@sanity/ui": "^4.0.0",
     "@types/react": "^19.0.0",
