@@ -21,7 +21,7 @@ npm install @microbit/sanity-plugin-python-editor-v3
 
 ## Usage
 
-> This is a **Sanity Studio v6** plugin. It is published as an ES module only.
+> This is a **Sanity Studio v6 (6.27 or later) and v7** plugin. It is published as an ES module only.
 
 Add it as a plugin in `sanity.config.ts` (or .js):
 
